@@ -1,0 +1,15 @@
+{
+  "name": "taux-de-change",
+  "description": "Convertit des montants entre devises au taux officiel du jour de la Banque centrale européenne.",
+  "version": "1.0.0",
+  "author": {
+    "name": "jimmyMisa"
+  },
+  "license": "MIT",
+  "keywords": [
+    "devises",
+    "taux de change",
+    "BCE",
+    "conversion"
+  ]
+}

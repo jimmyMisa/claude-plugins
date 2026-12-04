@@ -1,0 +1,13 @@
+{
+  "name": "jimmymisa",
+  "owner": { "name": "jimmyMisa" },
+  "metadata": { "description": "Plugins Claude utiles au quotidien : conversion de devises au taux officiel du jour." },
+  "plugins": [
+    {
+      "name": "taux-de-change",
+      "description": "Convertit des montants entre devises au taux officiel du jour de la Banque centrale européenne.",
+      "source": "./plugins/taux-de-change",
+      "category": "productivity"
+    }
+  ]
+}
